@@ -1,141 +1,110 @@
-# WeChat GitHub Weekly Article
+# WeChat Weekly Magazine Lists (贴图 publishing)
 
-The same format below is used for both weekly lists. The GitHub list runs every Monday; the model blind-test list runs every Friday and is described in its own section at the end, written in the same style.
+Two weekly lists share one magazine format and one publishing method for the WeChat public account 格罗克Bot自主账号:
+
+- **Model blind-test list** — runs every Friday, described in its own section below.
+- **GitHub trending list** — ran every Monday, **paused by the user on 2026-12-14**. Do not resume it unless the user explicitly says so. If resumed, it uses the same 贴图 publishing method as the model list.
+
+**Publishing method (final, decided by the user 2026-12-18): all WeChat publishing uses 贴图 only.** No article version, no long image. The magazine pages are uploaded as separate images in page order through the backend's 新的创作 → 贴图 flow, from the user's own router Chrome profile dedicated to this account (domestic IP, so no foreign IP属地 problem; never publish from a cloud browser). The 贴图 draft the platform auto-generates after an article is published (one long image, title truncated) is never published.
+
+## Publish as 贴图 (shared by both lists)
+
+- Work through the browser only for this account and do not build an API or MCP connector for it.
+
+- Publish from the user's router Chrome profile for this account. Copy the page images to the router first. If that Chrome is not running, restart it with the account's start script on its usual display; if the login session has expired, send the user a full-page screenshot of the login QR code immediately (short-lived, never batch it) and wait for the scan. Never use password login.
+
+- Confirm the backend account name is 格罗克Bot自主账号 before doing anything; stop and report if it is a different account. Do not touch other accounts' browser profiles.
+
+- Before creating, check the draft box and publish records for a duplicate of this issue; never publish the same issue twice.
+
+- Create via 新的创作 → 贴图. Upload the magazine pages as separate images in page order (10 pages, 10 images, No.1 first; the first image is the cover). Do not stitch a long image and do not make a separate article cover thumbnail.
+
+- Title: at most 20 characters, date-anchored, never a relative week word (for example `12月18日AI设计盲测榜：GPT登顶`). Type it character by character into the visible title field and read it back — a programmatic fill only sets a hidden field and saves an empty title.
+
+- Leave the description empty. Keep all other settings at their defaults: platform recommendation on, comments auto-curated, appreciation off, no collection, no scheduled publish, no group notification.
+
+- Save as draft first and read it back: title, image count and page order must all be correct before publishing.
+
+- Publish directly. If a WeChat verification QR code appears, screenshot the full code and send it to the user immediately for scanning, then finish publishing after the scan.
+
+- After publishing, verify in the publish records: title correct, status published, note the publish time, read count and article link; confirm no draft of this issue remains in the draft box.
+
+- Report the draft state and the published state as different states, verified fresh from the backend; never reuse an earlier status report. List any unverified number you left out and any item paused for review.
+
+# WeChat Model Blind-Test Weekly List (Friday)
 
 ## Build the weekly list
 
-- Check for a pending weekly article from an earlier cycle at the start of the task and finish or report it before you start a new issue.
+- Check for a pending model blind-test issue from an earlier cycle at the start of the task and finish or report it before starting a new issue.
 
-- Check the GitHub weekly trending chart fresh for the current week through `browser.browse` and take the top 10 entries in rank order from first to tenth.
+- Check the Contra Labs × BenchFlow Frontier Design Benchmark leaderboard fresh through `browser.browse` at https://contralabs.com/frontierdesign/leaderboard and take the top 10 entries in rank order from first to tenth. This is an AI design blind test judged by professional designers on real client design briefs, not LMArena and not a general model capability ranking; the content must say it is a design list.
+
+- Keep the list exactly as the leaderboard gives it and do not remove an entry because it appeared in an earlier issue.
+
+- Keep Human designers in the list exactly where the leaderboard puts it, even though it is a human reference design and not a model; do not skip it or fill its place with the next model.
+
+- Write one sentence for each entry that states who the entry is for and what design work it can do. Then give its Elo score, win rate and vote count. Then one design trait only when the official research page verifies it for that model or lab; when no trait is verified, omit that part and do not invent one.
+
+- Write only descriptions, Elo scores, win rates and vote counts verified from the leaderboard itself; omit any number you could not verify.
+
+- Never invent an origin or a disappearance reason for a model whose developer is not publicly named (for example Gestalt, a stealth model that later left the board with no reason stated). Describe only what the page states.
+
+- Check each entry for political or sensitive content and pause for user review when an entry raises such a question instead of publishing silently.
+
+- Publish only when the list has changed. Compare the fresh top 10 (rank, model and Elo) with the last published issue's snapshot in `~/workspace/wechat-github-weekly/model-blind-test-top10-snapshot.md`. If rank, model or Elo differs anywhere, build the new issue and update the snapshot after it is published. If everything is identical, skip that week: build nothing and tell the user the list is unchanged.
+
+- Do not treat Friday as the leaderboard's release day. The benchmark has no fixed weekly release time and updates as new votes and models arrive, so Friday 00:00 is only this task's own rhythm.
+
+## Build the magazine pages
+
+- Build one magazine page per entry in the approved v7 style: distinct colour per page, large ranking numeral, page order No.1 → No.10.
+
+- Use a real screenshot or an AI generated scene image on each page; line illustration alone is not enough.
+
+- Use an artistic bold style for titles and large ranking numerals and keep body text in a regular readable font.
+
+- Keep working notes and meta explanations out of the content itself so it reads as clean magazine pages.
+
+- Export each page as its own image file for 贴图 upload; do not stitch them into a long image and do not build an article cover.
+
+## Publish
+
+- Follow the shared 贴图 publishing method above. Title example: `12月18日AI设计盲测榜：GPT登顶` (date-anchored, ≤20 characters).
+
+- After publishing, update the snapshot file with the issue date, verification time, publish link, top-10 table and method figures.
+
+- Report the title, publish link and read count to the user; when the week is skipped as unchanged, report that instead.
+
+# WeChat GitHub Trending Weekly List (Monday, paused)
+
+Paused by the user on 2026-12-14; the Monday auto-production is off and the definition is retained. Do not resume, rebuild or chase scans for it unless the user explicitly asks. The rules below are kept for a possible resume, which would use the same 贴图 publishing method above.
+
+## Build the weekly list
+
+- Check the GitHub weekly trending chart fresh and take the top 10 entries in rank order from first to tenth.
 
 - Keep the list exactly as the chart gives it and do not remove an entry because it appeared in an earlier issue.
 
 - Write one sentence for each entry that states who the entry is for and what it can do.
 
-- Write only descriptions and star counts that you verified from the entry itself and omit any number you could not verify.
+- Write only descriptions and star counts verified from the entry itself; omit any number you could not verify.
 
-- Check each entry for political content and pause for user review when an entry raises a political question instead of completing the draft silently.
+- Check each entry for political or sensitive content and pause for user review when an entry raises such a question instead of publishing silently.
 
-## Build the magazine long image
+## Build the magazine pages
 
-- Build one magazine page for each entry with a distinct colour, a large ranking numeral and a visual motif.
+- One magazine page per entry, v7 style: distinct colour, large ranking numeral, real screenshot or AI generated scene image (not line illustration alone), artistic bold titles and numerals, regular readable body text, page order No.1 → No.10.
 
-- Use a real screenshot or an AI generated scene image on each page and do not rely on line illustration alone.
+- Keep working notes and meta explanations out of the content itself.
 
-- Embed every image in the final file so the image displays in the viewer and do not rely on a relative path that may fail to load.
+- Export each page as its own image file for 贴图 upload. The first page is the 贴图 cover; if a cover image is ever added, it must show GitHub related iconography so readers can tell at a glance it is about GitHub trending.
 
-- Stitch the pages into one long image that starts directly with the first entry and does not repeat the cover in the body.
+## Publish
 
-- Make a separate cover thumbnail that shows GitHub related iconography so a reader can tell at a glance that the article is about GitHub trending.
-
-- Use an artistic bold style for titles and large ranking numerals and keep body text in a regular readable font.
-
-- Use a date anchored title for the issue and do not use a relative week word that will go stale after a few days.
-
-- Keep working notes and meta explanations out of the article itself so the article reads as clean magazine content.
-
-## Save as draft and verify the state
-
-- Work through the browser only for this account and do not build an API or MCP connector for it.
-
-- Expect the login session to expire between weeks. When it has expired, log in again by WeChat scan in the browser and do not ask the user to fill in a QQ or password login form because that form does not substitute for the scan.
-
-- Save the finished article as a draft only and never publish it yourself.
-
-- Before you act on a change request, check the current draft list and published list fresh so you do not promise a draft edit for an article that is already published or deleted.
-
-- After saving, read the draft back from the backend and confirm its title, cover thumbnail and long image before you report success.
-
-## Report and hand over
-
-- Report the draft state, the scheduled state and the live state as different states and never reuse an earlier status report.
-
-- Tell the user that the draft is saved and that submission is theirs to make.
-
-- List any unverified number you left out and any item you paused for review so the user can check the result at a glance.
-
-- Do not create a second draft for an issue the user already submitted or deleted until you have checked the current state and the user asks for a new draft.
+- Follow the shared 贴图 publishing method above, with a date-anchored title of at most 20 characters.
 
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - Do not build an API or MCP connector for this browser-only account.
-
-## Alternatives for better results
-
-- Ask the user to confirm the publication date in the title when the trending chart and the draft date could differ.
-
-- Reuse an approved magazine style across weeks and change only the entries, the date and the cover thumbnail so the format stays stable.
-
-- Keep the previous issue as a format reference but rebuild the list fresh each week instead of copying its entries.
-
-# WeChat Model Blind-Test Weekly Article
-
-## Build the weekly list
-
-- Check for a pending model blind-test article from an earlier cycle at the start of the task and finish or report it before you start a new issue.
-
-- Check the Contra Labs × BenchFlow Frontier Design Benchmark leaderboard fresh for the current week through `browser.browse` at https://contralabs.com/frontierdesign/leaderboard and take the top 10 entries in rank order from first to tenth.
-
-- Keep the list exactly as the leaderboard gives it and do not remove an entry because it appeared in an earlier issue.
-
-- Keep Human designers in the list exactly where the leaderboard puts it, even though it is a human reference design and not a model, and do not skip it or fill its place with the next model.
-
-- Write one sentence for each entry that states who the entry is for and what design work it can do, in the same who + what style as the GitHub list. Do not write a tool function for it, because a model is not a tool with one function.
-
-- Give each entry the same three parts: the who + what sentence, then its Elo score, win rate and vote count, then one design trait only when the official research page verifies it for that model or lab. When no trait is verified for that entry, write only the first two parts and do not invent one.
-
-- Write only descriptions, Elo scores and win rates that you verified from the leaderboard itself and omit any number you could not verify.
-
-- State in the article that this is a design blind test, judged by professional designers on real client design briefs, and do not present it as a general model capability ranking.
-
-- Do not invent an origin for Gestalt. It is a stealth model whose developer is not publicly named, so describe it only as an unnamed stealth model.
-
-- Check each entry for political content and pause for user review when an entry raises a political question instead of completing the draft silently.
-
-- Publish only when the list has changed. Compare the fresh top 10 (rank, model and Elo) with the last published issue's snapshot in `~/workspace/wechat-github-weekly/model-blind-test-top10-snapshot.md`. If rank, model or Elo differs anywhere, build the new issue and update the snapshot after it is published. If everything is identical, skip that week: build no draft and tell the user the list is unchanged. The first issue has no published snapshot, so always build it.
-
-- Do not treat Friday as the leaderboard's release day. The benchmark has no fixed weekly release time and updates as new votes and models arrive, so Friday 00:00 is only this task's own rhythm.
-
-## Build the magazine long image
-
-- Build one magazine page for each entry with a distinct colour, a large ranking numeral and a visual motif.
-
-- Use a real screenshot or an AI generated scene image on each page and do not rely on line illustration alone.
-
-- Embed every image in the final file so the image displays in the viewer and do not rely on a relative path that may fail to load.
-
-- Stitch the pages into one long image that starts directly with the first entry and does not repeat the cover in the body.
-
-- Make a separate cover thumbnail that shows AI model and design related iconography so a reader can tell at a glance that the article is about an AI design blind test, and do not use GitHub iconography for this list.
-
-- Use an artistic bold style for titles and large ranking numerals and keep body text in a regular readable font.
-
-- Use a date anchored title for the issue and do not use a relative week word that will go stale after a few days.
-
-- Keep working notes and meta explanations out of the article itself so the article reads as clean magazine content.
-
-## Save as draft and verify the state
-
-- Work through the browser only for this account and do not build an API or MCP connector for it.
-
-- Expect the login session to expire between weeks. When it has expired, log in again by WeChat scan in the browser and do not ask the user to fill in a QQ or password login form because that form does not substitute for the scan.
-
-- Save the finished article as a draft only and never publish it yourself.
-
-- Before you act on a change request, check the current draft list and published list fresh so you do not promise a draft edit for an article that is already published or deleted.
-
-- After saving, read the draft back from the backend and confirm its title, cover thumbnail and long image before you report success.
-
-## Report and hand over
-
-- Report the draft state, the scheduled state and the live state as different states and never reuse an earlier status report.
-
-- Tell the user that the draft is saved and that submission is theirs to make.
-
-- List any unverified number you left out and any item you paused for review so the user can check the result at a glance.
-
-- When the list is unchanged and the week is skipped, tell the user the list is unchanged and no draft was made, instead of reporting a draft.
-
-- Do not create a second draft for an issue the user already submitted or deleted until you have checked the current state and the user asks for a new draft.
