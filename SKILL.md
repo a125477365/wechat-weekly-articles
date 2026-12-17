@@ -97,7 +97,7 @@ Runs every Monday. Paused by the user on 2026-12-14 and resumed on 2026-12-18 wi
 
 - Keep working notes and meta explanations out of the content itself.
 
-- Export each page as its own image file for 贴图 upload, plus a vertical cover image uploaded first as the 贴图 cover — 11 images total. Cover design (user-chosen 2026-12-18, "chart teaser" style): deep-blue gradient vertical 1080×1440, Octocat mark, a date pill plus the 「GitHub 周榜」 title and a subtitle, then three gold/silver/bronze placeholder bars labelled NO.1 / NO.2 / NO.3 (no project names on the bars), and a 「＋另外 7 个 · 向左滑看全部」 line at the bottom. Each issue only the date and subtitle change; check the rendered cover visually (no overflowing or overlapping text, Octocat undistorted, date and title clear) before use.
+- Export each page as its own image file for 贴图 upload, plus a vertical cover image uploaded first as the 贴图 cover — 11 images total. Cover design (user-chosen 2026-12-18, "chart teaser" style, C2 standard white-silhouette version; the earlier deformed cat was rejected): deep-blue gradient vertical 1080×1440, the standard GitHub Invertocat mark in white placed directly on the deep-blue ground (official shape: round head, cat ears, curled tail; never an AI-generated or hand-drawn deformed cat), a date pill plus the 「GitHub 周榜」 title and a subtitle, then three gold/silver/bronze placeholder bars labelled NO.1 / NO.2 / NO.3 (no project names on the bars), and a 「＋另外 7 个 · 向左滑看全部」 line at the bottom. Each issue only the date and subtitle change; check the rendered cover visually (cat undistorted with clean edges, no overflowing or overlapping text, date and title clear) before use.
 
 ## Publish
 
