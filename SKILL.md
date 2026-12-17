@@ -17,7 +17,7 @@ Two weekly lists share one magazine format and one publishing method for the WeC
 
 - Before creating, check the draft box and publish records for a duplicate of this issue; never publish the same issue twice.
 
-- Create via 新的创作 → 贴图. Upload the magazine pages as separate images in page order (10 pages, 10 images, No.1 first; the first image is the cover). Do not stitch a long image and do not make a separate article cover thumbnail.
+- Create via 新的创作 → 贴图. 贴图 has no separate cover field — the first image is the cover. Upload 11 images in order: first a vertical cover image (title + list name + date, in the same style as the magazine pages, so the feed thumbnail shows at a glance which list it is), then the 10 magazine pages as separate images in page order (No.1 first). Do not stitch a long image and do not make a separate article cover thumbnail.
 
 - Title: at most 20 characters, date-anchored, never a relative week word (for example `12月18日AI设计盲测榜：GPT登顶`). Type it character by character into the visible title field and read it back — a programmatic fill only sets a hidden field and saves an empty title.
 
@@ -65,7 +65,7 @@ Two weekly lists share one magazine format and one publishing method for the WeC
 
 - Keep working notes and meta explanations out of the content itself so it reads as clean magazine pages.
 
-- Export each page as its own image file for 贴图 upload; do not stitch them into a long image and do not build an article cover.
+- Export each page as its own image file for 贴图 upload, plus a vertical cover image (title + list name + date, with AI design blind-test iconography, same style as the pages) uploaded first as the 贴图 cover — 11 images total. Do not stitch them into a long image and do not build an article cover.
 
 ## Publish
 
@@ -97,7 +97,7 @@ Runs every Monday. Paused by the user on 2026-12-14 and resumed on 2026-12-18 wi
 
 - Keep working notes and meta explanations out of the content itself.
 
-- Export each page as its own image file for 贴图 upload. The first page is the 贴图 cover; if a cover image is ever added, it must show GitHub related iconography so readers can tell at a glance it is about GitHub trending.
+- Export each page as its own image file for 贴图 upload, plus a vertical cover image (title + list name + date, with GitHub related iconography so readers can tell at a glance it is about GitHub trending, same style as the pages) uploaded first as the 贴图 cover — 11 images total.
 
 ## Publish
 
