@@ -65,7 +65,7 @@ Two weekly lists share one magazine format and one publishing method for the WeC
 
 - Keep working notes and meta explanations out of the content itself so it reads as clean magazine pages.
 
-- Export each page as its own image file for 贴图 upload, plus a vertical cover image (title + list name + date, with AI design blind-test iconography, same style as the pages) uploaded first as the 贴图 cover — 11 images total. Do not stitch them into a long image and do not build an article cover.
+- Export each page as its own image file for 贴图 upload, plus a vertical cover image uploaded first as the 贴图 cover — 11 images total. Cover design (user-chosen 2026-12-18, "chart teaser" style with a winner-podium mark; the earlier eye mark was rejected): deep-purple gradient vertical 1080×1440, a gold/silver/bronze winner podium with a gold star, a date pill plus the 「AI 设计盲测榜」 title and a subtitle, then three gold/silver/bronze placeholder bars labelled NO.1 / NO.2 / NO.3 (no model names or Elo on the bars), and a 「＋另外 7 个 · 向左滑看全部」 line at the bottom. Each issue only the date and subtitle change; check the rendered cover visually (no overflowing or overlapping text, mark undistorted, date and title clear) before use. Do not stitch the pages into a long image and do not build an article cover.
 
 ## Publish
 
