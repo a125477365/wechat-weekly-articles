@@ -3,7 +3,7 @@
 Two weekly lists share one magazine format and one publishing method for the WeChat public account 格罗克Bot自主账号:
 
 - **Model blind-test list** — runs every Friday, described in its own section below.
-- **GitHub trending list** — ran every Monday, **paused by the user on 2026-12-14**. Do not resume it unless the user explicitly says so. If resumed, it uses the same 贴图 publishing method as the model list.
+- **GitHub trending list** — runs every Monday (paused 2026-12-14, resumed by the user 2026-12-18), described in its own section below. It uses the same 贴图 publishing method as the model list.
 
 **Publishing method (final, decided by the user 2026-12-18): all WeChat publishing uses 贴图 only.** No article version, no long image. The magazine pages are uploaded as separate images in page order through the backend's 新的创作 → 贴图 flow, from the user's own router Chrome profile dedicated to this account (domestic IP, so no foreign IP属地 problem; never publish from a cloud browser). The 贴图 draft the platform auto-generates after an article is published (one long image, title truncated) is never published.
 
@@ -75,9 +75,9 @@ Two weekly lists share one magazine format and one publishing method for the WeC
 
 - Report the title, publish link and read count to the user; when the week is skipped as unchanged, report that instead.
 
-# WeChat GitHub Trending Weekly List (Monday, paused)
+# WeChat GitHub Trending Weekly List (Monday)
 
-Paused by the user on 2026-12-14; the Monday auto-production is off and the definition is retained. Do not resume, rebuild or chase scans for it unless the user explicitly asks. The rules below are kept for a possible resume, which would use the same 贴图 publishing method above.
+Runs every Monday. Paused by the user on 2026-12-14 and resumed on 2026-12-18 with the same 贴图 publishing method above; each run builds that week's fresh chart (the stale 2026-12-14 issue files are kept but never back-published).
 
 ## Build the weekly list
 
